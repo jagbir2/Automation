@@ -1,0 +1,11 @@
+---
+- name: This is the first scrpt
+  hosts: all
+  become: true
+  remote_user: ansible
+  tasks:
+    - name: This is to create the user
+      ansible.builtin.user:
+        user: jagbir
+        shell: /bin/bash
+        group: netops
